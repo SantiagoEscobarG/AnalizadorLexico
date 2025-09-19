@@ -1,0 +1,9 @@
+// Programa de prueba
+
+private int x = 42
+public double y = 3.14
+    
+print = "Hola mundo"
+
+entonces x > y
+     
